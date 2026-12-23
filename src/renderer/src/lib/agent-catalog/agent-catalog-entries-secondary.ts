@@ -160,6 +160,13 @@ export function secondaryAgentCatalogEntries(): AgentCatalogEntry[] {
       cmd: 'reasonix',
       searchAliases: ['deepseek'],
       homepageUrl: 'https://github.com/esengine/DeepSeek-Reasonix'
+    },
+    {
+      id: 'junie',
+      label: 'Junie',
+      cmd: 'junie',
+      searchAliases: ['jetbrains', 'intellij'],
+      homepageUrl: 'https://junie.jetbrains.com/'
     }
   ]
 }

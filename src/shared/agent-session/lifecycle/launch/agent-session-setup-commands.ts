@@ -122,6 +122,12 @@ export const AGENT_SESSION_SETUP_COMMANDS = [
     windowsInstallScript: 'https://cli.devin.ai/install.ps1'
   },
   {
+    agent: 'junie',
+    loginCommand: ['junie'],
+    installCommand: 'curl -fsSL https://junie.jetbrains.com/install.sh | bash',
+    windowsInstallScript: 'https://junie.jetbrains.com/install.ps1'
+  },
+  {
     agent: 'codebuddy',
     loginCommand: ['codebuddy'],
     slashCommand: '/login',
