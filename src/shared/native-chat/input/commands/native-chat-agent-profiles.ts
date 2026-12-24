@@ -163,6 +163,11 @@ const NATIVE_CHAT_AGENT_PROFILES: Record<NativeChatAgent, NativeChatAgentProfile
     keepsScannedSkills: true,
     expandsSlashCommandsFromText: true
   },
+  // Junie reports skills only once a session starts, so resting chats rely on the scan.
+  junie: {
+    skillPrefix: '/',
+    skillSourceOwner: 'junie'
+  },
   // Orca knows no Qoder CN skill folders yet; live sessions report their own commands.
   'qoder-cn': null
 }

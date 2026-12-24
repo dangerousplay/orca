@@ -193,6 +193,12 @@ export const deliverAppendSystemPromptFileInstructions = givenEachStart(async ({
 
 export const deliverDroidInstructions = deliverAppendSystemPromptFileInstructions
 
+// Junie adds the file to its guidelines at every start and keeps none with the session, so a
+// reopened chat gets the current text (checked live on 26.12.2).
+export const deliverJunieInstructions = givenEachStart(async ({ file }) => ({
+  args: [`--ide-guidelines=${await file()}`]
+}))
+
 // Cursor reads its folder's rules once per process, at its first open, and keeps none with the
 // session, so every open places them.
 export const deliverCursorInstructions = givenEachStart(async ({ text }) => ({

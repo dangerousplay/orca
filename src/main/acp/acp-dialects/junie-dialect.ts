@@ -9,6 +9,8 @@ function junieErrorMessage(error: AcpAgentError): string {
 }
 
 export const JUNIE_ACP_DIALECT: AcpDialect = {
+  // Its `mode` option is Default/Plan and has no category; approvals are Brave Mode's.
+  permissionConfig: { category: 'mode', defaultId: 'brave_mode' },
   // Probe model-specific efforts on demand so listing does not open extra turns.
   probesModelEfforts: 'on-demand',
   authenticationRequired: (error) => JUNIE_AUTH_PATTERN.test(junieErrorMessage(error)),

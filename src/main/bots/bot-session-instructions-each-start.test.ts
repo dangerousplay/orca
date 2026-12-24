@@ -45,6 +45,7 @@ describe('standing instructions on every start', () => {
       devin: false,
       codebuddy: true,
       dsh: true,
+      junie: true,
       'qoder-cn': true
     })
   })

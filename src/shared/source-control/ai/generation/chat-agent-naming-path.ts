@@ -22,6 +22,7 @@ const SKIPPED = new Set([
   'codebuddy',
   'muse',
   'dsh',
+  'junie',
   'qoder-cn'
 ])
 const NATIVE = new Set(['grok', 'antigravity'])
